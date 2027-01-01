@@ -26,7 +26,25 @@
 
                      <p>Trilha sonora</p>
            
-                     <audio src="https://drive.google.com/uc?export=download&id=15Etm6ho-ICOma6wuRBcvQnLtebPKpfYT" controls preload autoplay loop></audio>
+                     <audio src="https://drive.google.com/uc?export=download&id=15Etm6ho-ICOma6wuRBcvQnLtebPKpfYT" 
+                         controls 
+                         preload 
+                         autoplay 
+                         muted 
+                         loop
+                    ></audio>
+                     <script>
+                         const audio = document.querySelector('audio');
+                         const msg = document.getElementById('msg-erro');
+                         
+                        // Detecta o erro no carregamento
+                         audio.addEventListener('erro',() => {
+                             msg.textContent = 'Não foi possível carregar áudio. Verifique o link e o formato.';
+                         });
+                      </script>                        
+                    
+           
+
     </section>
     
     

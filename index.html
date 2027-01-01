@@ -30,24 +30,14 @@
         
         <p>Trilha sonora</p>
         
-        <audio 
-            src="https://drive.google.com/uc?export=download&id=15Etm6ho-ICOma6wuRBcvQnLtebPKpfYT"
+        <audio id="musica"
+            src="https://drive.google.com/uc?export=download&id=15Etm6ho-ICOma6wuRBcvQnLtebPKpfYT">
             controls
             preload
             autoplay
-            muted
             loop>
-            <source src="https://drive.google.com/uc?export=download&id=15Etm6ho-ICOma6wuRBcvQnLtebPKpfYT" type="audio/mpeg">
-        </audio>
-        <button id="ativarSom">Ativar som</button>
-        <script>
-            const audio = document.querySelector('audio');
-            const msg = document.getElementById('msg-error');
-            // Detecta o erro no carregamento
-            audio.addEventListener('error',() => {
-                msg.textContent = 'Não foi possível carregar áudio. Verifique o link e o formato.';
-            });
-        </script>
+        </audio
+        <button id="ativarSom">Ativar som</button>   
     </section>
 </body>
 </html>

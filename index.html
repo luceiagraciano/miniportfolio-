@@ -2,51 +2,51 @@
 <html>
 <lang="pt-br">
 <head>
+    <meta charset="UTF-8">
     <title>Mini portfólio HTML e CSS</title> 
 </head>
 <body>
     <h1>Luceia Graciano de Oliveira</h1>
-      <p>Minha rede <a href="https://br.linkedin.com/in/luc%C3%A9ia-graciano-de-oliveira-adm"> social</a></p>
-       <section>
-              <h2>Quem sou eu</h2>
-                <p>Sou Luceia Graciano tenho 40 anos, minha formação acadêmica é em segurança do trabalho e gestão ambiental. 
-                <br>Trabalho na área de logística em uma indústria de chocolates finos como conferente.
-                </p>
-                <h3>Minha lista de coisas favoritas</h3>
-                  <ol>
-                     <li>Cinema</li>
-                     <li>Fazer Compras</li>
-                     <li>Feira Gastronômica</li>
-                     <li>Museu</li>
-                     <li>Música</li>
-                     <li>Parque</li>
-                     <li>Praia</li>
-                  </ol>
-                     <p>Vídeo <a href="https://www.youtube.com/watch?v=h_ObYQtqJhc"> YouTube</a></p>
-
-                     <p>Trilha sonora</p>
-           
-                     <audio src="https://drive.google.com/file/d/15Etm6ho-ICOma6wuRBcvQnLtebPKpfYT/view?usp=drivesdk"
-                         controls 
-                         preload 
-                         autoplay 
-                         muted 
-                         loop
-                    ></audio>
-                     <script>
-                         const audio = document.querySelector('audio');
-                         const msg = document.getElementById('msg-erro');
-                         
-                        // Detecta o erro no carregamento
-                         audio.addEventListener('erro',() => {
-                             msg.textContent = 'Não foi possível carregar áudio. Verifique o link e o formato.';
-                         });
-                      </script>                        
-                    
-           
-
+    <p>Minha rede <a href="https://br.linkedin.com/in/luc%C3%A9ia-graciano-de-oliveira-adm"> social</a></p>
+    
+    <section>
+        <h2>Quem sou eu</h2>
+        <p>Sou Luceia Graciano tenho 40 anos, minha formação acadêmica é em segurança do trabalho e gestão ambiental. 
+        <br>Trabalho na área de logística em uma indústria de chocolates finos como conferente.
+        </p>
+        
+        <h3>Minha lista de coisas favoritas</h3>
+        <ol>
+            <li>Cinema</li>
+            <li>Fazer Compras</li>
+            <li>Feira Gastronômica</li>
+            <li>Museu</li>
+            <li>Música</li>
+            <li>Parque</li>
+            <li>Praia</li>
+        </ol>
+        
+        <p>Vídeo <a href="https://www.youtube.com/watch?v=h_ObYQtqJhc"> YouTube</a></p>
+        
+        <p>Trilha sonora</p>
+        
+        <audio 
+            src="https://drive.google.com/uc?export=download&id=ID_DO_ARQUIVO">
+            controls
+            preload
+            autoplay
+            muted
+            loop>
+        </audio>
+        
+        <script>
+            const audio = document.querySelector('audio');
+            const msg = document.getElementById('msg-error');
+            // Detecta o erro no carregamento
+            audio.addEventListener('error',() => {
+                msg.textContent = 'Não foi possível carregar áudio. Verifique o link e o formato.';
+            });
+        </script>
     </section>
-    
-    
 </body>
 </html>

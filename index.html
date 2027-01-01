@@ -31,13 +31,23 @@
         <p>Trilha sonora</p>
         
         <audio
-            src="https://drive.google.com/file/d/15Etm6ho-ICOma6wuRBcvQnLtebPKpfYT/view?usp=drivesdk">
+            src="https://drive.google.com/uc?export=download&id=15Etm6ho-ICOma6wuRBcvQnLtebPKpfYT/view?usp=drivesdk">
             controls
             preload
             autoplay
             muted
             loop>
         </audio>
+        <p id="msg-erro" style="color:red;"></p>
+
+        <script>
+            const audio = document.querySelector('audio');
+            const msg   = document.getElementById('msg-erro');
+
+            // Detecta erro no carregamento (evento correto é 'error')
+            audio.addEventListener('error', () => {
+                msg.textContent = 'Não foi possível carregar o áudio. Verifique o link e o formato.';
+            });
     </section>
 </body>
 </html>
